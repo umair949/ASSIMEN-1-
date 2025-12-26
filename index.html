@@ -1,11 +1,260 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JS.Q/A</title>
+  <meta charset="UTF-8">
+  <title>JavaScript Assignment Questions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background: #f9f9f9;
+    }
+    .question {
+      margin-bottom: 30px;
+      padding: 10px 15px;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .question-title {
+      font-weight: bold;
+      font-size: 18px;
+      color: #333;
+      margin-bottom: 8px;
+    }
+    ul {
+      margin-top: 5px;
+      margin-left: 20px;
+    }
+    pre {
+      background: #f1f1f1;
+      padding: 10px;
+      border-radius: 5px;
+    }
+  </style>
 </head>
 <body>
+
+  <h1>JavaScript Assignment – Questions</h1>
+
+  <div class="question">
+    <div class="question-title">Question 1: Variable Declarations and Initialization</div>
+    <p>Create three variables:</p>
+    <ul>
+      <li>productName (string with value "Laptop")</li>
+      <li>price (number with value 999.99)</li>
+      <li>inStock (boolean with value true)</li>
+    </ul>
+    <p>Console.log all three variables in a single statement.</p>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 2: Mathematical Operations</div>
+    <ul>
+      <li>The remainder when 27 is divided by 4</li>
+      <li>The square of 12 using exponentiation operator (**)</li>
+      <li>Increment 8 by 1 using ++ operator</li>
+      <li>Decrement 15 by 2 using -= operator</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 3: String Concatenation and Case Conversion</div>
+    <ul>
+      <li>firstName = "alex"</li>
+      <li>lastName = "SMITH"</li>
+      <li>Concatenate with a space</li>
+      <li>Convert to proper case (first letter uppercase, rest lowercase)</li>
+      <li>Find the total length of full name</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 4: if-else Conditional Logic</div>
+    <ul>
+      <li>If temperature > 30 → "Hot day"</li>
+      <li>If temperature between 20 and 30 → "Pleasant day"</li>
+      <li>Otherwise → "Cold day"</li>
+      <li>Test with temperature = 25</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 5: Comparison Operators</div>
+    <ul>
+      <li>Check if 15 is strictly equal to "15"</li>
+      <li>Check if 20 is greater than 15 AND less than 25</li>
+      <li>Check if 10 is not equal to 10 OR 5 is greater than 3</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 6: Array Manipulation - Basics</div>
+    <ul>
+      <li>Create array: ["red", "green", "blue"]</li>
+      <li>Add "yellow" at the end</li>
+      <li>Remove the first element</li>
+      <li>Insert "purple" at index 1</li>
+      <li>Console.log final array and its length</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 7: Array Manipulation - splice()</div>
+    <ul>
+      <li>Remove "cherry"</li>
+      <li>Replace "date" with "dragonfruit"</li>
+      <li>Extract middle 3 elements into a new array</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 8: for Loop - Number Sequence</div>
+    <ul>
+      <li>Print numbers from 1 to 10</li>
+      <li>Skip number 5 using continue</li>
+      <li>Stop at 8 using break</li>
+      <li>Calculate sum of printed numbers</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 9: Nested for Loop - Pattern</div>
+    <pre>
+*
+**
+***
+****
+*****
+    </pre>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 10: String Methods - Search and Extract</div>
+    <ul>
+      <li>Find the position of "fox"</li>
+      <li>Extract "brown fox" using substring/slice</li>
+      <li>Check if the text contains "dog"</li>
+      <li>Get character at position 10</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 11: String Replacement</div>
+    <ul>
+      <li>Replace first "JavaScript" with "coding"</li>
+      <li>Replace ALL "JavaScript" with "JS"</li>
+      <li>Replace "awesome" with uppercase "AWESOME"</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 12: Number Rounding and Formatting</div>
+    <ul>
+      <li>Round to 2 decimal places</li>
+      <li>Round to nearest integer</li>
+      <li>Get floor value</li>
+      <li>Get ceiling value</li>
+      <li>Format to 4 decimal places</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 13: Random Number Generation</div>
+    <ul>
+      <li>Random integer between 1 and 100</li>
+      <li>Random decimal between 0 and 1 with 3 decimals</li>
+      <li>Random number between 50 and 75</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 14: Type Conversion</div>
+    <ul>
+      <li>Convert string "123" to number</li>
+      <li>Convert string "45.67" to float</li>
+      <li>Convert number 789 to string</li>
+      <li>Check type after converting "true" to boolean</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 15: Date and Time Operations</div>
+    <ul>
+      <li>Create current Date object</li>
+      <li>Extract year, month (0-11), and day</li>
+      <li>Get hours (24-hour format)</li>
+      <li>Format as "YYYY-MM-DD"</li>
+      <li>Create date for December 25, 2024</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 16: Function - Basic Calculator</div>
+    <p>Create a function that performs +, -, *, / operations and handles division by zero.</p>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 17: Function - Local vs Global Variables</div>
+    <p>Demonstrate difference between local and global variables using a counter.</p>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 18: switch Statement - Day of Week</div>
+    <p>Return day name based on number (0–6) with default case.</p>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 19: while Loop - Countdown</div>
+    <ul>
+      <li>Countdown from 10 to 1</li>
+      <li>Print "Blast off!"</li>
+      <li>Calculate factorial of 5</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 20: do...while Loop - User Input Simulation</div>
+    <p>Simulate password attempts (max 5 tries).</p>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 21: Array Methods with for Loop</div>
+    <ul>
+      <li>Find maximum value</li>
+      <li>Calculate average</li>
+      <li>Filter numbers greater than 50</li>
+      <li>Reverse array without using reverse()</li>
+    </ul>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 22: Event Handling Simulation</div>
+    <p>Handle button click, validate input, display greeting, reset field.</p>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 23: Form Validation Function</div>
+    <p>Validate email and password with error messages.</p>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 24: Temperature Converter</div>
+    <p>Convert between Celsius and Fahrenheit.</p>
+  </div>
+
+  <div class="question">
+    <div class="question-title">Question 25: Shopping Cart Array Operations</div>
+    <ul>
+      <li>Add item</li>
+      <li>Remove item</li>
+      <li>Calculate total</li>
+      <li>Apply discount</li>
+      <li>List item names</li>
+    </ul>
+  </div>
+    
     <script src="./app.js"></script>
 </body>
 </html>
